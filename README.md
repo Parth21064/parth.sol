@@ -27,6 +27,8 @@ Live Demo!: See it in action on the Celo Sepolia testnet.
 Deployed Smart Contract
 View on Blockscout
 
+Contract address: 0x6C08340EdAf22F797E471aaC2c36B114697b519b
+
 Smart Contract Code
 text
 // SPDX-License-Identifier: MIT
